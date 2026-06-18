@@ -1,0 +1,44 @@
+# ──────────────────────────────────────────
+# Generated EdgeWorker functions
+# Keep the directory itself via .gitkeep
+# ──────────────────────────────────────────
+functions/*
+!functions/.gitkeep
+
+# ──────────────────────────────────────────
+# Frontend (temporary helper UI)
+# ──────────────────────────────────────────
+frontend/
+
+# ──────────────────────────────────────────
+# Documentation ingestion tooling
+# (internal — not needed by end users)
+# The compiled reference in docs/_compiled/ is what the agent reads;
+# the raw scraped sources and build-time scripts are not needed.
+# ──────────────────────────────────────────
+ingest.py
+config.py
+CODEGEN_REFERENCE_PROMPT.md
+COMPILE_PROMPT.md
+docs/techdocs-akamai-com/
+docs/index.json
+docs/feasibility-edgeworkers-llm-proxy.md
+
+# ──────────────────────────────────────────
+# Python
+# ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.env
+
+# ──────────────────────────────────────────
+# OS / editor noise
+# ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
